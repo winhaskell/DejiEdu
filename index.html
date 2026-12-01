@@ -1,1 +1,281 @@
-qqq
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南京得骥教育 | 专注艺术升学规划 · 文化课冲刺 · 名校托举</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  <!-- 顶部招生热线与校区提示 -->
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div>🎓 南京本地口碑升学品牌 · 艺术生文化课 / 综合升学规划一站式服务</div>
+      <div class="top-tools">
+        <span>咨询热线：400-XXX-XXXX / 025-XXXX-XXXX</span>
+        <a href="#consultSec" class="top-cta">免费领取升学评估</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主导航栏 -->
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-badge">骥</div>
+        <div>
+          <span class="brand-name">南京得骥教育</span>
+          <span class="brand-sub">NANJING DEJI EDUCATION</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#top">首页</a>
+        <a href="#coursesSec">核心课程</a>
+        <a href="#advantageSec">教学优势</a>
+        <a href="#teachersSec">名师团队</a>
+        <a href="#casesSec">升学成果</a>
+        <a href="#campusSec">校区环境</a>
+        <a href="#consultSec" class="btn-nav">预约试听</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 首屏 Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="hero-tag">千里马常有 · 得骥而致远</span>
+        <h1>量身定制升学路径<br />助力南京学子圆梦理想名校</h1>
+        <p>深耕南京本土升学教研，聚焦艺考文化课全托冲刺、中高考一对一培优及志愿填报规划，小班精细化管理，让每一分努力都精准提分。</p>
+        <div class="hero-btns">
+          <a href="#consultSec" class="btn-primary">预约免费试听与学情诊断</a>
+          <a href="#coursesSec" class="btn-outline">查看2026招生简章</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10+年</strong><span>南京教研积淀</span></div>
+          <div><strong>1对1</strong><span>定制提分方案</span></div>
+          <div><strong>全封闭</strong><span>双师督学管理</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>📋 10秒获取专属升学规划</h3>
+        <p>填写学生当前年级与目标方向，教研老师1对1免费分析提分空间</p>
+        <form id="quickForm">
+          <input type="text" id="qName" placeholder="学生/家长称呼 *" required />
+          <input type="tel" id="qPhone" placeholder="联系手机号 *" required />
+          <select id="qGrade">
+            <option value="高三艺考文化课冲刺">高三艺考文化课冲刺</option>
+            <option value="高三文化课全托/一对一">高三文化课全托/一对一</option>
+            <option value="初三中考冲刺培优">初三中考冲刺培优</option>
+            <option value="初高中同步学科辅导">初高中同步学科辅导</option>
+            <option value="升学路径与志愿填报规划">升学路径与志愿填报规划</option>
+          </select>
+          <button type="submit" class="btn-primary" style="width:100%;">立即免费预约评估</button>
+        </form>
+        <div id="quickResult" class="form-msg"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心课程体系（支持分类筛选） -->
+  <section class="section" id="coursesSec">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-en">CORE CURRICULUM</span>
+          <h2>得骥核心课程体系</h2>
+        </div>
+        <div class="filter-tabs" id="courseTabs">
+          <button class="f-tab active" data-filter="all">全部课程</button>
+          <button class="f-tab" data-filter="art">艺考文化课</button>
+          <button class="f-tab" data-filter="gaokao">高考培优</button>
+          <button class="f-tab" data-filter="zhongkao">中考冲刺</button>
+        </div>
+      </div>
+      <div class="course-grid" id="courseGrid">
+        <div class="course-card" data-cat="art">
+          <span class="c-badge">王牌班型</span>
+          <h3>艺考生文化课百日全托营</h3>
+          <p>专为美术、音乐、传媒、舞蹈等艺考生研发，砍掉偏题怪题，主抓高频必考基础分，快速构建知识体系。</p>
+          <ul>
+            <li>15-20人精品小班，分层走班教学</li>
+            <li>专职班主任全天候盯背默与手机统一管理</li>
+          </ul>
+          <a href="#consultSec" class="card-link">预约试听名额 →</a>
+        </div>
+        <div class="course-card" data-cat="gaokao">
+          <span class="c-badge gold">精准提分</span>
+          <h3>高考全科1对1定制培优</h3>
+          <p>针对薄弱学科进行靶向诊断，匹配南京资深把关教师，一单一案制定周度与月度提分路线图。</p>
+          <ul>
+            <li>入学全真学情测评，直击失分痛点</li>
+            <li>灵活排课，实时向家长反馈课堂掌握度</li>
+          </ul>
+          <a href="#consultSec" class="card-link">预约试听名额 →</a>
+        </div>
+        <div class="course-card" data-cat="zhongkao">
+          <span class="c-badge">冲刺重点</span>
+          <h3>初三中考全日制 / 周末冲刺班</h3>
+          <p>紧扣南京中考命题风向，强化数理化压轴题思维与语文英语读写模块，助力冲刺四大名校及重点高中。</p>
+          <ul>
+            <li>历年南京模拟卷精讲精练，周周过关测试</li>
+            <li>心理疏导与考前答题规范专项训练</li>
+          </ul>
+          <a href="#consultSec" class="card-link">预约试听名额 →</a>
+        </div>
+        <div class="course-card" data-cat="art gaokao">
+          <span class="c-badge gold">升学护航</span>
+          <h3>新高考选科与志愿填报规划</h3>
+          <p>结合历年江苏省高校投档数据与艺术类综合分折算规则，科学规避滑档风险，最大化每一分价值。</p>
+          <ul>
+            <li>一对一深度家庭访谈，兼顾城市与专业前景</li>
+            <li>出分后专家团队全程指导志愿表核验</li>
+          </ul>
+          <a href="#consultSec" class="card-link">预约试听名额 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四大教学优势 -->
+  <section class="section bg-soft" id="advantageSec">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="sec-en">WHY CHOOSE DEJI</span>
+        <h2>为什么南京家长信赖得骥教育？</h2>
+      </div>
+      <div class="adv-grid">
+        <div class="adv-box">
+          <div class="adv-num">01</div>
+          <h3>本土资深教研团队</h3>
+          <p>核心教师均具备多年毕业班带教经验，深谙江苏新高考与南京中考重难点，讲得透、抓得准。</p>
+        </div>
+        <div class="adv-box">
+          <div class="adv-num">02</div>
+          <h3>“双师+班主任”闭环督学</h3>
+          <p>任课老师抓课堂效率，专职班主任抓课后落实，每日错题清零、单词背诵打卡，杜绝拖延。</p>
+        </div>
+        <div class="adv-box">
+          <div class="adv-num">03</div>
+          <h3>独立沉浸式学习校区</h3>
+          <p>宽敞明亮的标准化教室、独立背书区与自习答疑室，营造心无旁骛的高效备考氛围。</p>
+        </div>
+        <div class="adv-box">
+          <div class="adv-num">04</div>
+          <h3>家校透明化实时沟通</h3>
+          <p>建立专属家校服务群，每日反馈出勤、课堂表现与周测成绩变化，让家长随时掌握进步轨迹。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 名师风采与升学成果 -->
+  <section class="section" id="teachersSec">
+    <div class="container dual-grid">
+      <div>
+        <div class="sec-head">
+          <div>
+            <span class="sec-en">FACULTY TEAM</span>
+            <h2>教研名师风采</h2>
+          </div>
+        </div>
+        <div class="teacher-list">
+          <div class="t-card">
+            <img src="images/teacher-1.jpg" alt="语文教研组长" onerror="this.style.display='none'" />
+            <div>
+              <strong>王老师 · 高中语文教研带头人</strong>
+              <p>12年毕业班教学经验，独创“文言文实词速记与作文审题五步法”，擅长帮助艺考生短期突破语文瓶颈。</p>
+            </div>
+          </div>
+          <div class="t-card">
+            <img src="images/teacher-2.jpg" alt="数学教研组长" onerror="this.style.display='none'" />
+            <div>
+              <strong>李老师 · 数学提分把关名师</strong>
+              <p>专注基础薄弱生数学逆袭，化繁为简拆解函数与立体几何高频题型，让学生听得懂、拿得到分。</p>
+            </div>
+          </div>
+          <div class="t-card">
+            <img src="images/teacher-3.jpg" alt="英语教研组长" onerror="this.style.display='none'" />
+            <div>
+              <strong>张老师 · 英语与升学规划导师</strong>
+              <p>深耕新高考英语阅读与读后续写技巧，兼任江苏省艺考综合分志愿规划顾问，累计指导数百名学子升学。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="casesSec">
+        <div class="sec-head">
+          <div>
+            <span class="sec-en">ADMISSION RESULTS</span>
+            <h2>历届学子升学喜报</h2>
+          </div>
+        </div>
+        <div class="case-box">
+          <div class="case-item">
+            <span class="c-score">文化课提升 +118分</span>
+            <strong>陈同学（美术艺考生）→ 录取：南京艺术学院</strong>
+            <p>专业省统考过线后入营全托3个月，数学从42分提升至98分，总分超出投档线35分。</p>
+          </div>
+          <div class="case-item">
+            <span class="c-score">文化课提升 +96分</span>
+            <strong>林同学（音乐艺考生）→ 录取：南京师范大学</strong>
+            <p>针对英语与文综薄弱项进行1对1强化补漏，最终文化双过线顺利圆梦心仪师范名校。</p>
+          </div>
+          <div class="case-item">
+            <span class="c-score">中考提升 +64分</span>
+            <strong>周同学（南京初三应届生）→ 录取：南京市重点高中</strong>
+            <p>春季学期加入周末冲刺小班，理化实验题与压轴题专项突破，一模到中考实现跨越式进步。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 校区环境与预约试听 -->
+  <section class="section bg-soft" id="campusSec">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-en">CAMPUS &amp; CONTACT</span>
+          <h2>校区环境与预约到访</h2>
+        </div>
+      </div>
+      <div class="campus-grid">
+        <div class="campus-photos">
+          <div class="photo-card">
+            <img src="images/campus-1.jpg" alt="得骥教育精品小班教室" onerror="this.style.display='none'" />
+            <span>精品小班多媒体教室</span>
+          </div>
+          <div class="photo-card">
+            <img src="images/campus-2.jpg" alt="得骥教育沉浸式自习室" onerror="this.style.display='none'" />
+            <span>沉浸式独立自习督学区</span>
+          </div>
+        </div>
+        <div class="consult-panel" id="consultSec">
+          <h3>📅 预约到校参观 / 免费体验课</h3>
+          <p>提交信息后将自动生成【到校试听体验券】，凭证到校可免费领取《南京中高考高频考点手册》一份。</p>
+          <form id="visitForm">
+            <input type="text" id="vName" placeholder="学生姓名 *" required />
+            <input type="tel" id="vPhone" placeholder="家长手机号 *" required />
+            <input type="date" id="vDate" required />
+            <select id="vCourse">
+              <option value="艺考生文化课百日全托营">意向课程：艺考生文化课百日全托营</option>
+              <option value="高考全科1对1定制培优">意向课程：高考全科1对1定制培优</option>
+              <option value="初三中考冲刺班">意向课程：初三中考冲刺班</option>
+              <option value="升学与志愿填报一对一咨询">意向课程：升学与志愿填报一对一咨询</option>
+            </select>
+            <button type="submit" class="btn-primary" style="width:100%;">生成到校试听体验凭证</button>
+          </form>
+          <div id="visitResult" class="form-msg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>南京得骥教育</h4>
