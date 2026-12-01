@@ -1,0 +1,134 @@
+:root {
+  --primary: #1B3B6F;
+  --primary-dark: #11264A;
+  --accent: #E67E22;
+  --accent-hover: #CF6D17;
+  --bg-page: #F6F8FB;
+  --bg-card: #FFFFFF;
+  --bg-soft: #EBF0F7;
+  --text-main: #1E293B;
+  --text-muted: #64748B;
+  --border: #E2E8F0;
+  --radius: 10px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg-page); color: var(--text-main); line-height: 1.65; font-size: 15px;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+.container { width: 92%; max-width: 1180px; margin: 0 auto; }
+
+/* 顶部通栏 */
+.top-bar { background: var(--primary-dark); color: #CBD5E1; font-size: 13px; padding: 8px 0; }
+.top-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+
+/* 导航栏 */
+header {
+  background: var(--bg-card); border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+.nav-wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-badge {
+  width: 42px; height: 42px; border-radius: 8px; background: var(--primary); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px;
+}
+.brand-title { font-size: 21px; font-weight: 700; color: var(--primary); display: block; line-height: 1.2; }
+.brand-sub { font-size: 11px; color: var(--text-muted); letter-spacing: 1px; }
+.nav-links { display: flex; gap: 24px; align-items: center; }
+.nav-links a { font-weight: 500; transition: 0.2s; }
+.nav-links a:hover { color: var(--primary); }
+.btn-cta {
+  background: var(--accent); color: #fff !important; padding: 9px 18px;
+  border-radius: 6px; font-weight: 600; border: none; cursor: pointer;
+}
+.btn-cta:hover { background: var(--accent-hover); }
+.menu-btn { display: none; font-size: 24px; background: none; border: none; cursor: pointer; }
+
+/* 首屏 Hero */
+.hero {
+  background: linear-gradient(135deg, rgba(17,38,74,0.92), rgba(27,59,111,0.88)), url('../images/hero-edu.jpg') center/cover no-repeat;
+  color: #fff; padding: 76px 0 84px; text-align: center;
+}
+.hero h1 { font-size: 36px; font-weight: 700; margin-bottom: 14px; letter-spacing: 1.5px; }
+.hero p { color: #E2E8F0; max-width: 720px; margin: 0 auto 30px; font-size: 16px; }
+.hero-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.btn-outline {
+  border: 1.5px solid #fff; color: #fff; padding: 9px 22px; border-radius: 6px; font-weight: 600;
+}
+
+/* 核心优势数据栏 */
+.stats-bar {
+  background: var(--bg-card); border-radius: var(--radius); padding: 26px;
+  margin-top: -36px; box-shadow: 0 10px 28px rgba(17,38,74,0.08);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; text-align: center;
+}
+.stat-num { font-size: 26px; font-weight: 800; color: var(--primary); }
+.stat-label { font-size: 13px; color: var(--text-muted); }
+
+/* 通用板块 */
+.section { padding: 64px 0; }
+.sec-head { text-align: center; margin-bottom: 36px; }
+.sec-title { font-size: 28px; color: var(--primary); font-weight: 700; margin-bottom: 6px; }
+.sec-sub { color: var(--text-muted); font-size: 14px; }
+
+/* 课程体系筛选与卡片 */
+.filter-tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 28px; flex-wrap: wrap; }
+.f-tab {
+  padding: 8px 18px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg-card);
+  cursor: pointer; font-weight: 600; color: var(--text-muted);
+}
+.f-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+.course-card {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: 0.25s; display: flex; flex-direction: column; justify-content: space-between;
+}
+.course-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(27,59,111,0.08); border-color: var(--primary); }
+.c-tag {
+  display: inline-block; background: var(--bg-soft); color: var(--primary);
+  font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 4px; margin-bottom: 10px;
+}
+.course-card h3 { font-size: 18px; color: var(--text-main); margin-bottom: 8px; }
+.course-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
+.c-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed var(--border); padding-top: 12px; }
+
+/* 师资与教学服务 */
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+.info-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+
+/* 在线试听预约 */
+.booking-box {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 32px; max-width: 820px; margin: 0 auto; box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.f-group { display: flex; flex-direction: column; }
+.f-group label { font-size: 13px; color: var(--text-muted); margin-bottom: 5px; font-weight: 600; }
+.f-group input, .f-group select {
+  padding: 11px 14px; border: 1px solid var(--border); border-radius: 6px; font-size: 15px; background: var(--bg-page);
+}
+.voucher-box {
+  margin-top: 20px; padding: 18px; background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; display: none;
+}
+
+/* 页脚 */
+footer { background: var(--primary-dark); color: #CBD5E1; padding: 48px 0 24px; font-size: 13px; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; margin-bottom: 24px; }
+.footer-grid h4 { color: #fff; font-size: 16px; margin-bottom: 10px; }
+.copy-bar { border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; text-align: center; }
+
+@media (max-width: 768px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .menu-btn { display: block; }
+  .nav-links {
+    display: none; position: absolute; top: 76px; left: 0; width: 100%; background: #fff;
+    flex-direction: column; padding: 20px; border-bottom: 1px solid var(--border); gap: 16px;
+  }
+  .nav-links.open { display: flex; }
+  .hero h1 { font-size: 26px; }
+}
